@@ -1,0 +1,13 @@
+#! /bin/bash
+sudo podman run -ti --rm --cap-add CAP_SYS_ADMIN \
+  -v /home:/data \
+  -e ZERO_URL=s3://mybucket/zeroborg \
+  -e ZERO_PASS="123456789012345678901234567890" \
+  -e S3_ACCESS_KEY_ID=XYZ0000000000000 \
+  -e S3_SECRET_KEY="00000000000000000000000000000000" \
+  -e S3_ENDPOINT=https://nbg1.your-objectstorage.com \
+  -e BORG_PATH=v2.0.0b20 \
+  -e BORG_PASSPHRASE="000000000000000000000000" \
+  -e HOST_ID=laptop \
+  zeroborg-200b20 \
+  "$@"

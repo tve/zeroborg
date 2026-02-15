@@ -1,0 +1,21 @@
+[cache]
+dir = "/var/cache/zerofs"
+disk_size_gb = 2.0
+memory_size_gb = 1.0
+
+[storage]
+url = "$ZERO_URL"
+encryption_password = "$ZERO_PASS"
+
+[servers.ninep]
+addresses = ["127.0.0.1:5564"]
+unix_socket = "/tmp/zerofs.9p.sock"
+
+[filesystem]
+max_size_gb = 4000
+compression = "lz4"
+
+[aws]
+access_key_id = "$S3_ACCESS_KEY_ID"
+secret_access_key = "$S3_SECRET_KEY"
+endpoint = "$S3_ENDPOINT"

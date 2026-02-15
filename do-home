@@ -1,0 +1,1 @@
+./doit borg create -v -s -p -x home /data -C zstd
